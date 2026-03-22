@@ -1,0 +1,17 @@
+[2026-03-21 09:40:38,145] INFO in __init__: >>> LA APLICACIÓN HA INICIADO CORRECTAMENTE <<<
+[2026-03-21 09:43:33,701] INFO in __init__: >>> LA APLICACIÓN HA INICIADO CORRECTAMENTE <<<
+[2026-03-21 09:46:42,461] INFO in __init__: >>> LA APLICACIÓN HA INICIADO CORRECTAMENTE <<<
+[2026-03-21 09:46:54,078] INFO in auth: LOGIN EXITOSO: Usuario ID: 3 | Email: guillermo24@example.com
+[2026-03-21 09:48:33,408] INFO in __init__: >>> LA APLICACIÓN HA INICIADO CORRECTAMENTE <<<
+[2026-03-21 09:48:48,446] INFO in auth: LOGIN EXITOSO: Usuario ID: 3 | Email: guillermo24@example.com
+[2026-03-21 09:48:48,787] INFO in main: PERFIL ACCEDIDO: Usuario guillermo24@example.com entró a su perfil.
+[2026-03-21 09:48:55,156] INFO in main: PERFIL ACCEDIDO: Usuario guillermo24@example.com entró a su perfil.
+[2026-03-21 09:48:56,809] INFO in auth: LOGOUT: Usuario finalizó sesión.
+[2026-03-21 09:49:10,485] INFO in auth: LOGIN EXITOSO: Usuario ID: 3 | Email: guillermo24@example.com
+[2026-03-21 09:49:10,500] INFO in main: PERFIL ACCEDIDO: Usuario guillermo24@example.com entró a su perfil.
+[2026-03-21 19:41:04,474] INFO in main: PERFIL ACCEDIDO: Usuario guillermo24@example.com entró a su perfil.
+[2026-03-21 21:37:11,416] INFO in main: PERFIL ACCEDIDO: Usuario guillermo24@example.com entró a su perfil.
+[2026-03-21 21:37:17,075] INFO in auth: LOGOUT: Usuario finalizó sesión.
+[2026-03-21 21:37:36,727] INFO in auth: LOGIN EXITOSO: Usuario ID: 3 | Email: guillermo24@example.com
+[2026-03-21 21:37:37,050] INFO in main: PERFIL ACCEDIDO: Usuario guillermo24@example.com entró a su perfil.
+[2026-03-21 21:37:44,418] INFO in main: PERFIL ACCEDIDO: Usuario guillermo24@example.com entró a su perfil.

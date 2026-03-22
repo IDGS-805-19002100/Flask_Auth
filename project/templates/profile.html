@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 class="title">
+  Bienvenido, {{ current_user.name }}
+</h1>
+<p>Has iniciado sesión con el correo: {{ current_user.email }}</p>
+<br>
+{% if current_user.has_role('admin') %}
+  Si eres administrador puedes entrar al área de <a href="/admin">Administrador</a>.
+{% endif %}
+{% endblock %}
